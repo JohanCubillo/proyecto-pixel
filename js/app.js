@@ -19,7 +19,7 @@ const VOLC = [['Rincón de la Vieja', -85.324, 10.83, 3, 3.2], ['Miravalles', -8
 const q = new URLSearchParams(location.search);
 const [PROV, CANT, CASAS0, EST] = await Promise.all(['provincias', 'cantones', 'casas', 'estado'].map(f => fetch(`data/${f}.json`, { cache: 'no-cache' }).then(r => r.json())));
 let CASAS = CASAS0;
-$('nSeg').textContent = fmt(EST.seguidores); $('nCol').textContent = '₡' + fmt(EST.seguidores * 5);
+$('nSeg').textContent = fmt(EST.seguidores); $('nCol').textContent = '₡' + fmt(EST.seguidores * 5 + (EST.donaciones || 0));
 
 // ---------------------------------------------------------------- escena
 const stage = $('stage');
@@ -217,10 +217,31 @@ function place(i) {
   bodies.setMatrixAt(i, M4); roofs.setMatrixAt(i, M4); wins.setMatrixAt(i, M4);
 }
 const dirty = () => { bodies.instanceMatrix.needsUpdate = roofs.instanceMatrix.needsUpdate = wins.instanceMatrix.needsUpdate = true; };
-houses.forEach((h, i) => { place(i); roofs.setColorAt(i, roofCol(h.p)); }); dirty();
+const GOLD_BODY = new THREE.Color(0xffd24a), GOLD_ROOF = new THREE.Color(0xffa800), WHITE = new THREE.Color(0xffffff);
+houses.forEach((h, i) => { place(i); roofs.setColorAt(i, h.p.oro ? GOLD_ROOF : roofCol(h.p)); bodies.setColorAt(i, h.p.oro ? GOLD_BODY : WHITE); }); dirty();
 scene.add(bodies, roofs, wins);
 const setScale = (i, v) => { houses[i].s = v; place(i); dirty(); };
 setCasas(N);
+
+// casas de oro (donaron): brillo y destellos alrededor
+const golds = [];
+{
+  const c = document.createElement('canvas'); c.width = c.height = 64; const x = c.getContext('2d');
+  const g = x.createRadialGradient(32, 32, 0, 32, 32, 32); g.addColorStop(0, 'rgba(255,230,140,1)'); g.addColorStop(.35, 'rgba(255,200,60,.55)'); g.addColorStop(1, 'rgba(255,180,0,0)');
+  x.fillStyle = g; x.fillRect(0, 0, 64, 64);
+  const glowT = new THREE.CanvasTexture(c);
+  const c2 = document.createElement('canvas'); c2.width = c2.height = 32; const y = c2.getContext('2d'); y.fillStyle = '#fff6c8';
+  y.beginPath(); y.moveTo(16, 0); y.lineTo(19, 13); y.lineTo(32, 16); y.lineTo(19, 19); y.lineTo(16, 32); y.lineTo(13, 19); y.lineTo(0, 16); y.lineTo(13, 13); y.closePath(); y.fill();
+  const starT = new THREE.CanvasTexture(c2);
+  for (const h of houses) if (h.p.oro) {
+    const grp = new THREE.Group(); grp.position.copy(h.pos);
+    const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowT, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
+    glow.position.y = .7 * HS; glow.scale.setScalar(3.2 * HS); grp.add(glow);
+    const stars = [];
+    for (let k = 0; k < 6; k++) { const st = new THREE.Sprite(new THREE.SpriteMaterial({ map: starT, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending })); st.userData.o = k / 6; grp.add(st); stars.push(st); }
+    scene.add(grp); golds.push({ glow, stars });
+  }
+}
 
 // corazones entre vecinos
 {
@@ -312,7 +333,7 @@ function focus(i, quick) {
   beacon.position.copy(h.pos); beacon.visible = true;
   flyTo(h.pos, quick ? 6 : 7, new THREE.Vector3(.15, .9, 1));
   $('cWho').textContent = h.handle; $('cWhere').textContent = h.place;
-  $('cMeta').textContent = (h.p.net === 'ig' ? 'Instagram' : 'TikTok') + (h.p.day ? ' · llegó el día ' + h.p.day : '');
+  $('cMeta').textContent = (h.p.oro ? '🏆 Casa de oro' + (h.p.dono ? ' · donó ₡' + fmt(h.p.dono) : '') + ' · ' : '') + (h.p.net === 'ig' ? 'Instagram' : 'TikTok') + (h.p.day ? ' · llegó el día ' + h.p.day : '');
   $('cNb').innerHTML = neighbors(i).map(j => `<button class="chip" data-i="${j}">${esc(houses[j].handle)}</button>`).join('');
   $('card').hidden = false; document.body.classList.add('carding'); $('copied').textContent = '';
   try { history.replaceState(null, '', '?u=' + encodeURIComponent(h.p.u)); } catch (e) {}
@@ -428,6 +449,10 @@ renderer.setAnimationLoop(() => {
   town.group.position.y = TOWN_Y + Math.sin(t * .5) * .25;
   if (!tour) bus.position.y = town.group.position.y + .02;
   for (const s of smokes) { const u = (t * .12 + s.userData.o) % 1; s.position.set(s.userData.x + u * 2, s.userData.y + u * 5, s.userData.z - u); s.scale.setScalar(.8 + u * 2.4); s.material.opacity = .45 * (1 - u); }
+  for (const g of golds) {
+    g.glow.material.opacity = .65 + .25 * Math.sin(t * 2.2);
+    g.stars.forEach((st, k) => { const u = (t * .35 + st.userData.o) % 1, a = st.userData.o * 6.283 + t * .6; st.position.set(Math.cos(a) * .9 * HS, (.3 + u * 1.6) * HS, Math.sin(a) * .9 * HS); st.scale.setScalar((.18 + .12 * Math.sin(t * 6 + k)) * HS); st.material.opacity = Math.sin(u * Math.PI); });
+  }
   halo.scale.setScalar(1 + .35 * Math.sin(t * 4)); beam.material.opacity = .25 + .12 * Math.sin(t * 3);
   const dist = cam.position.distanceTo(ctr.target);
   scene.fog.near = dist * 1.4; scene.fog.far = dist * 4 + 200; seaMat.uniforms.fogNear.value = scene.fog.near; seaMat.uniforms.fogFar.value = scene.fog.far;
