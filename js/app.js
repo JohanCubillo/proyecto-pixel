@@ -194,7 +194,7 @@ const byUser = new Map(), pairs = [];
 const houses = [];
 for (const p of CASAS) {
   if (p.pueblo) {                                                   // casa en el Pueblo Pixel (flotando sobre el Caribe)
-    const a = p.pueblo.a ?? 1.15, r = p.pueblo.r ?? 5.6;
+    const a = p.pueblo.a ?? 1.2, r = p.pueblo.r ?? 3.5;
     const h = { p, town: new THREE.Vector3(Math.cos(a) * r, 0, Math.sin(a) * r), rot: Math.atan2(-Math.cos(a), -Math.sin(a)), s: 1, place: 'Pueblo Pixel', handle: (p.net === 'ig' ? '@' : '') + p.u };
     h.pos = new THREE.Vector3(X(TOWN_AT[0]), TOWN_Y, Z(TOWN_AT[1])).add(h.town);
     houses.push(h); byUser.set(p.u.toLowerCase(), h); continue;
