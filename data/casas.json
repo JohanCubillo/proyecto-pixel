@@ -308,5 +308,427 @@
 "lat": 10.0,
 "lon": -84.117,
 "day": 13
+},
+{
+"u": "isaac.a.q.27",
+"net": "ig",
+"prov": "Heredia",
+"canton": "Barva",
+"dist": "Santa Lucía",
+"lat": 10.022,
+"lon": -84.112,
+"day": 14
+},
+{
+"u": "jeff_19_29",
+"net": "ig",
+"prov": "Limón",
+"canton": "Limón",
+"dist": "Limón centro",
+"lat": 9.991,
+"lon": -83.03,
+"day": 14
+},
+{
+"u": "judith_matarrita",
+"net": "ig",
+"prov": "Guanacaste",
+"canton": "Nicoya",
+"dist": "Nicoya",
+"lat": 10.147,
+"lon": -85.452,
+"day": 14
+},
+{
+"u": "seb_calderon01",
+"net": "ig",
+"prov": "Cartago",
+"canton": "Cartago",
+"dist": "La Cangreja",
+"lat": 9.864,
+"lon": -83.919,
+"day": 14
+},
+{
+"u": "_abril.diaz12_",
+"net": "ig",
+"prov": "Guanacaste",
+"canton": "Cañas",
+"dist": "Cañas",
+"lat": 10.428,
+"lon": -85.093,
+"day": 14
+},
+{
+"u": "hawk1_02040",
+"net": "ig",
+"prov": "San José",
+"canton": "San José",
+"dist": "Pavas",
+"lat": 9.948,
+"lon": -84.133,
+"day": 14
+},
+{
+"u": "gugi_vm",
+"net": "ig",
+"prov": "Heredia",
+"canton": "Heredia",
+"dist": "Ulloa (Lagunilla)",
+"lat": 9.985,
+"lon": -84.135,
+"day": 14
+},
+{
+"u": "karolz_m",
+"net": "ig",
+"prov": "Alajuela",
+"canton": "Palmares",
+"dist": "",
+"lat": 10.052,
+"lon": -84.447,
+"day": 14,
+"vecino": "ktalinamramirez"
+},
+{
+"u": "alequiroscampos",
+"net": "ig",
+"prov": "Cartago",
+"canton": "Cartago",
+"dist": "Aguacaliente",
+"lat": 9.847,
+"lon": -83.918,
+"day": 14
+},
+{
+"u": "cindy.brizuela.83",
+"net": "ig",
+"prov": "Limón",
+"canton": "Guácimo",
+"dist": "Guácimo",
+"lat": 10.211,
+"lon": -83.684,
+"day": 14
+},
+{
+"u": "dconejojimenez",
+"net": "ig",
+"prov": "Limón",
+"canton": "Guácimo",
+"dist": "Guácimo",
+"lat": 10.211,
+"lon": -83.684,
+"day": 14,
+"vecino": "cindy.brizuela.83"
+},
+{
+"u": "kathia4685",
+"net": "ig",
+"prov": "Limón",
+"canton": "Guácimo",
+"dist": "",
+"lat": 10.205,
+"lon": -83.69,
+"day": 14
+},
+{
+"u": "ehimmy3",
+"net": "ig",
+"prov": "San José",
+"canton": "Tibás",
+"dist": "",
+"lat": 9.958,
+"lon": -84.079,
+"day": 14
+},
+{
+"u": "jeycovi",
+"net": "ig",
+"prov": "Heredia",
+"canton": "Heredia",
+"dist": "Mercedes",
+"lat": 10.009,
+"lon": -84.125,
+"day": 14
+},
+{
+"u": "kayah.ms",
+"net": "ig",
+"prov": "Puntarenas",
+"canton": "Esparza",
+"dist": "",
+"lat": 9.993,
+"lon": -84.664,
+"day": 14
+},
+{
+"u": "je__________",
+"net": "ig",
+"prov": "San José",
+"canton": "Desamparados",
+"dist": "San Antonio",
+"lat": 9.897,
+"lon": -84.06,
+"day": 14
+},
+{
+"u": "rafaelguzman3313",
+"net": "ig",
+"prov": "Cartago",
+"canton": "La Unión",
+"dist": "",
+"lat": 9.906,
+"lon": -83.987,
+"day": 14
+},
+{
+"u": "jeremy_cv_06",
+"net": "ig",
+"prov": "Puntarenas",
+"canton": "Puntarenas",
+"dist": "Paquera",
+"lat": 9.82,
+"lon": -84.94,
+"day": 14
+},
+{
+"u": "ter_hope",
+"net": "ig",
+"prov": "Heredia",
+"canton": "Heredia",
+"dist": "",
+"lat": 10.002,
+"lon": -84.115,
+"day": 14
+},
+{
+"u": "adrianarroyoguzman",
+"net": "ig",
+"prov": "Cartago",
+"canton": "Alvarado",
+"dist": "Cervantes",
+"lat": 9.889,
+"lon": -83.81,
+"day": 14
+},
+{
+"u": "javierfranciscov",
+"net": "ig",
+"prov": "Guanacaste",
+"canton": "Nicoya",
+"dist": "San Antonio (Corralillo)",
+"lat": 10.1,
+"lon": -85.37,
+"day": 14
+},
+{
+"u": "danny_19733",
+"net": "ig",
+"prov": "San José",
+"canton": "Escazú",
+"dist": "San Antonio",
+"lat": 9.905,
+"lon": -84.143,
+"day": 14
+},
+{
+"u": "jarielasalas",
+"net": "ig",
+"prov": "Cartago",
+"canton": "Jiménez",
+"dist": "Pejibaye",
+"lat": 9.81,
+"lon": -83.7,
+"day": 14
+},
+{
+"u": "mar_h28",
+"net": "ig",
+"prov": "Alajuela",
+"canton": "Alajuela",
+"dist": "San José",
+"lat": 9.998,
+"lon": -84.237,
+"day": 14
+},
+{
+"u": "zehiroke",
+"net": "ig",
+"prov": "Guanacaste",
+"canton": "Tilarán",
+"dist": "Tilarán",
+"lat": 10.468,
+"lon": -84.968,
+"day": 14
+},
+{
+"u": "erickruizmata",
+"net": "ig",
+"prov": "Alajuela",
+"canton": "Los Chiles",
+"dist": "San Jorge",
+"lat": 10.9,
+"lon": -84.67,
+"day": 14
+},
+{
+"u": "thebluejazmin",
+"net": "ig",
+"prov": "Cartago",
+"canton": "Cartago",
+"dist": "Oriental (Los Ángeles)",
+"lat": 9.864,
+"lon": -83.912,
+"day": 14
+},
+{
+"u": "yurvin10",
+"net": "ig",
+"prov": "Heredia",
+"canton": "Heredia",
+"dist": "Heredia (Fátima)",
+"lat": 9.998,
+"lon": -84.12,
+"day": 14
+},
+{
+"u": "princess_kaver",
+"net": "ig",
+"prov": "Cartago",
+"canton": "Cartago",
+"dist": "Dulce Nombre",
+"lat": 9.845,
+"lon": -83.893,
+"day": 14
+},
+{
+"u": "andres_cortes311",
+"net": "ig",
+"prov": "Puntarenas",
+"canton": "Osa",
+"dist": "Palmar",
+"lat": 8.96,
+"lon": -83.465,
+"day": 14
+},
+{
+"u": "httpss.jamil",
+"net": "ig",
+"prov": "Alajuela",
+"canton": "San Carlos",
+"dist": "Quesada",
+"lat": 10.323,
+"lon": -84.428,
+"day": 14
+},
+{
+"u": "lezama_diaz01",
+"net": "ig",
+"prov": "Alajuela",
+"canton": "Orotina",
+"dist": "Ceiba",
+"lat": 9.89,
+"lon": -84.56,
+"day": 14
+},
+{
+"u": "umartinezb",
+"net": "ig",
+"prov": "Alajuela",
+"canton": "Alajuela",
+"dist": "Tambor (Quebradas)",
+"lat": 10.06,
+"lon": -84.24,
+"day": 14
+},
+{
+"u": "sberenaiis",
+"net": "ig",
+"prov": "Alajuela",
+"canton": "San Ramón",
+"dist": "San Juan",
+"lat": 10.09,
+"lon": -84.46,
+"day": 14
+},
+{
+"u": "__fanyidzx",
+"net": "ig",
+"prov": "Limón",
+"canton": "Limón",
+"dist": "Limón (Moín)",
+"lat": 10.0,
+"lon": -83.08,
+"day": 14
+},
+{
+"u": "__saborio_",
+"net": "ig",
+"prov": "Heredia",
+"canton": "San Isidro",
+"dist": "San Isidro",
+"lat": 10.018,
+"lon": -84.058,
+"day": 14
+},
+{
+"u": "n0xian3045",
+"net": "ig",
+"prov": "Guanacaste",
+"canton": "Liberia",
+"dist": "Liberia",
+"lat": 10.635,
+"lon": -85.437,
+"day": 14
+},
+{
+"u": "alvaromcerdas",
+"net": "ig",
+"prov": "Guanacaste",
+"canton": "Santa Cruz",
+"dist": "Tempate (Huacas)",
+"lat": 10.354,
+"lon": -85.811,
+"day": 14
+},
+{
+"u": "00_____breness",
+"net": "ig",
+"prov": "Cartago",
+"canton": "Oreamuno",
+"dist": "",
+"lat": 9.874,
+"lon": -83.896,
+"day": 14
+},
+{
+"u": "__jjsalax__",
+"net": "ig",
+"prov": "Alajuela",
+"canton": "San Ramón",
+"dist": "",
+"lat": 10.088,
+"lon": -84.47,
+"day": 14
+},
+{
+"u": "_dav.barrientozs",
+"net": "ig",
+"prov": "Heredia",
+"canton": "Sarapiquí",
+"dist": "Puerto Viejo",
+"lat": 10.457,
+"lon": -84.016,
+"day": 14
+},
+{
+"u": "esteban_.rojass",
+"net": "ig",
+"prov": "Alajuela",
+"canton": "Zarcero",
+"dist": "",
+"lat": 10.186,
+"lon": -84.391,
+"day": 14
 }
 ]
