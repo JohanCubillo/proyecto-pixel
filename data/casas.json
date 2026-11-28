@@ -730,5 +730,165 @@
 "lat": 10.186,
 "lon": -84.391,
 "day": 14
+},
+{
+"u": "luis.ca50",
+"net": "tt",
+"prov": "Puntarenas",
+"canton": "Puntarenas",
+"dist": "Carrizal",
+"lat": 9.99,
+"lon": -84.725,
+"day": 14
+},
+{
+"u": "antonio.corella8",
+"net": "tt",
+"prov": "Limón",
+"canton": "Limón",
+"dist": "Limón (Pueblo Nuevo)",
+"lat": 9.985,
+"lon": -83.045,
+"day": 14
+},
+{
+"u": "valeria210912",
+"net": "tt",
+"prov": "San José",
+"canton": "Desamparados",
+"dist": "",
+"lat": 9.898,
+"lon": -84.065,
+"day": 14
+},
+{
+"u": "cxx_xx08",
+"net": "tt",
+"prov": "Cartago",
+"canton": "Jiménez",
+"dist": "Juan Viñas",
+"lat": 9.899,
+"lon": -83.743,
+"day": 14
+},
+{
+"u": "pescaconestilo0",
+"net": "tt",
+"prov": "Alajuela",
+"canton": "Alajuela",
+"dist": "",
+"lat": 10.017,
+"lon": -84.214,
+"day": 14
+},
+{
+"u": "jorhanzellbt33",
+"net": "tt",
+"prov": "Limón",
+"canton": "Siquirres",
+"dist": "",
+"lat": 10.099,
+"lon": -83.507,
+"day": 14
+},
+{
+"u": "papoi659",
+"net": "tt",
+"prov": "Alajuela",
+"canton": "Poás",
+"dist": "Carrillos",
+"lat": 10.033,
+"lon": -84.275,
+"day": 14
+},
+{
+"u": "esteban_guillen_masis",
+"net": "tt",
+"prov": "Cartago",
+"canton": "Cartago",
+"dist": "Quebradilla",
+"lat": 9.83,
+"lon": -83.94,
+"day": 14
+},
+{
+"u": "aaron25985",
+"net": "tt",
+"prov": "San José",
+"canton": "Pérez Zeledón",
+"dist": "",
+"lat": 9.374,
+"lon": -83.703,
+"day": 14
+},
+{
+"u": "chacon.ns_google",
+"net": "tt",
+"prov": "Alajuela",
+"canton": "Grecia",
+"dist": "",
+"lat": 10.073,
+"lon": -84.312,
+"day": 14
+},
+{
+"u": "nico_j2009",
+"net": "tt",
+"prov": "San José",
+"canton": "San José",
+"dist": "San Francisco de Dos Ríos",
+"lat": 9.917,
+"lon": -84.06,
+"day": 14
+},
+{
+"u": "neikel.rojas5",
+"net": "tt",
+"prov": "Guanacaste",
+"canton": "Tilarán",
+"dist": "",
+"lat": 10.465,
+"lon": -84.972,
+"day": 14
+},
+{
+"u": "matsamu",
+"net": "tt",
+"prov": "Limón",
+"canton": "Pococí",
+"dist": "Guápiles",
+"lat": 10.215,
+"lon": -83.786,
+"day": 14
+},
+{
+"u": "joshua_67676",
+"net": "tt",
+"prov": "Cartago",
+"canton": "Turrialba",
+"dist": "",
+"lat": 9.904,
+"lon": -83.683,
+"day": 14
+},
+{
+"u": "natan2013_",
+"net": "tt",
+"prov": "Guanacaste",
+"canton": "Nicoya",
+"dist": "Nosara",
+"lat": 9.98,
+"lon": -85.65,
+"day": 14
+},
+{
+"u": "joel_dv40",
+"net": "tt",
+"prov": "Cartago",
+"canton": "Cartago",
+"dist": "Tierra Blanca",
+"lat": 9.91,
+"lon": -83.89,
+"day": 14
 }
 ]
