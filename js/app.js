@@ -193,6 +193,12 @@ function claim(x, z) { const k = gk(x, z); if (!grid.has(k)) grid.set(k, []); gr
 const byUser = new Map(), pairs = [];
 const houses = [];
 for (const p of CASAS) {
+  if (p.pueblo) {                                                   // casa en el Pueblo Pixel (flotando sobre el Caribe)
+    const a = p.pueblo.a ?? 1.15, r = p.pueblo.r ?? 5.6;
+    const h = { p, town: new THREE.Vector3(Math.cos(a) * r, 0, Math.sin(a) * r), rot: Math.atan2(-Math.cos(a), -Math.sin(a)), s: 1, place: 'Pueblo Pixel', handle: (p.net === 'ig' ? '@' : '') + p.u };
+    h.pos = new THREE.Vector3(X(TOWN_AT[0]), TOWN_Y, Z(TOWN_AT[1])).add(h.town);
+    houses.push(h); byUser.set(p.u.toLowerCase(), h); continue;
+  }
   let x = X(p.lon), z = Z(p.lat);
   const nb = p.vecino && byUser.get(String(p.vecino).replace(/^@/, '').toLowerCase());
   const s = nb ? takeSlot(nb.pos.x, nb.pos.z, null) : takeSlot(x, z, p.lat.toFixed(2) + ',' + p.lon.toFixed(2));
@@ -236,7 +242,8 @@ const golds = [];
   for (const h of houses) if (h.p.oro) {
     const grp = new THREE.Group(); grp.position.copy(h.pos);
     // casa de oro propia: más grande, metálica y con luz
-    const model = new THREE.Group(); model.scale.setScalar(HS * 1.8); grp.add(model);
+    const GS = h.p.pueblo ? .78 : HS * 1.8; h.gs = GS;
+    const model = new THREE.Group(); model.scale.setScalar(GS); grp.add(model);
     const gold = new THREE.MeshStandardMaterial({ color: 0xffc83d, metalness: .85, roughness: .22, emissive: 0x8a5200, emissiveIntensity: .55 });
     const gold2 = new THREE.MeshStandardMaterial({ color: 0xff9f1a, metalness: .9, roughness: .18, emissive: 0x7a3a00, emissiveIntensity: .5 });
     const lit = new THREE.MeshStandardMaterial({ color: 0xfff1b0, emissive: 0xffd36b, emissiveIntensity: 2.2 });
@@ -248,13 +255,13 @@ const golds = [];
     star.position.y = 2.05; star.scale.set(1, 1.4, 1);
     [body, roof, chim].forEach(m => { m.castShadow = true; });
     model.add(body, roof, chim, door, w1, w2, star); model.rotation.y = h.rot;
-    const light = new THREE.PointLight(0xffc040, 2.5, 3.5 * HS * 6, 1.6); light.position.y = 1.2 * HS * 1.8; grp.add(light);
-    const beamG = new THREE.Mesh(new THREE.CylinderGeometry(.12 * HS * 3, .5 * HS * 3, 9, 24, 1, true), new THREE.MeshBasicMaterial({ color: 0xffd54a, transparent: true, opacity: .28, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide }));
+    const light = new THREE.PointLight(0xffc040, h.p.pueblo ? 6 : 2.5, h.p.pueblo ? 5 : 3.5 * HS * 6, 1.6); light.position.y = 1.2 * GS; grp.add(light);
+    const beamG = new THREE.Mesh(new THREE.CylinderGeometry(.12 * GS / .6, .5 * GS / .6, 9, 24, 1, true), new THREE.MeshBasicMaterial({ color: 0xffd54a, transparent: true, opacity: .28, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide }));
     beamG.position.y = 4.5; grp.add(beamG);
-    const ring = new THREE.Mesh(new THREE.RingGeometry(1.2 * HS, 1.55 * HS, 48), new THREE.MeshBasicMaterial({ color: 0xffd54a, transparent: true, opacity: .8, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending }));
+    const ring = new THREE.Mesh(new THREE.RingGeometry(.67 * GS, .86 * GS, 48), new THREE.MeshBasicMaterial({ color: 0xffd54a, transparent: true, opacity: .8, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending }));
     ring.rotation.x = -Math.PI / 2; ring.position.y = .02; grp.add(ring);
     const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowT, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
-    glow.position.y = 1.1 * HS; glow.scale.setScalar(5.5 * HS); grp.add(glow);
+    glow.position.y = .6 * GS; glow.scale.setScalar(3 * GS); grp.add(glow);
     const stars = [];
     for (let k = 0; k < 10; k++) { const st = new THREE.Sprite(new THREE.SpriteMaterial({ map: starT, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending })); st.userData.o = k / 10; grp.add(st); stars.push(st); }
     scene.add(grp); golds.push({ h, grp, glow, stars, model, star, beam: beamG, ring });
@@ -498,11 +505,11 @@ renderer.setAnimationLoop(() => {
   if (!tour) bus.position.y = town.group.position.y + .02;
   for (const s of smokes) { const u = (t * .12 + s.userData.o) % 1; s.position.set(s.userData.x + u * 2, s.userData.y + u * 5, s.userData.z - u); s.scale.setScalar(.8 + u * 2.4); s.material.opacity = .45 * (1 - u); }
   for (const g of golds) {
-    g.grp.visible = g.h.s > .3; g.grp.position.set(g.h.pos.x, g.h.pos.y + (g.h.dy || 0), g.h.pos.z); g.model.scale.setScalar(HS * 1.8 * g.h.s);
+    g.grp.visible = g.h.s > .3; g.grp.position.set(g.h.pos.x, g.h.pos.y + (g.h.dy || 0) + (g.h.p.pueblo ? Math.sin(t * .5) * .25 : 0), g.h.pos.z); g.model.scale.setScalar(g.h.gs * g.h.s);
     g.star.rotation.y = t * 2; g.star.position.y = 2.05 + Math.sin(t * 2.5) * .08;
     g.beam.material.opacity = .2 + .1 * Math.sin(t * 2); g.ring.scale.setScalar(1 + .25 * Math.sin(t * 3)); g.ring.material.opacity = .5 + .3 * Math.sin(t * 3);
     g.glow.material.opacity = .65 + .25 * Math.sin(t * 2.2);
-    g.stars.forEach((st, k) => { const u = (t * .35 + st.userData.o) % 1, a = st.userData.o * 6.283 + t * .6; st.position.set(Math.cos(a) * 1.5 * HS, (.3 + u * 3) * HS, Math.sin(a) * 1.5 * HS); st.scale.setScalar((.3 + .18 * Math.sin(t * 6 + k)) * HS); st.material.opacity = Math.sin(u * Math.PI); });
+    g.stars.forEach((st, k) => { const u = (t * .35 + st.userData.o) % 1, a = st.userData.o * 6.283 + t * .6; const q = g.h.gs / 1.8; st.position.set(Math.cos(a) * 1.5 * q, (.3 + u * 3) * q, Math.sin(a) * 1.5 * q); st.scale.setScalar((.3 + .18 * Math.sin(t * 6 + k)) * q); st.material.opacity = Math.sin(u * Math.PI); });
   }
   halo.scale.setScalar(1 + .35 * Math.sin(t * 4)); beam.material.opacity = .25 + .12 * Math.sin(t * 3);
   const dist = cam.position.distanceTo(ctr.target);

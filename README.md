@@ -24,6 +24,7 @@ Todo vive en `data/`. Para los comentarios de un día nuevo:
    - Opcional `"vecino": "otro_usuario"`: la casa queda pegada a la de esa persona, con un corazón.
    - Opcional `"color": "#ffaa00"`: color del techo.
    - Opcional `"oro": true, "dono": 1000`: casa de oro con brillo y destellos para quien donó; la tarjeta muestra cuánto donó.
+   - Opcional `"pueblo": {"a": 1.15, "r": 5.6}`: la casa va en el Pueblo Pixel en vez del mapa (`a` = ángulo, `r` = distancia al centro).
 2. Actualizá `data/estado.json` con el día y los seguidores. `donaciones` es la suma de colones donados aparte; se le suma a lo recaudado (seguidores × ₡5).
 3. Subí los cambios; GitHub Pages publica solo en un minuto.
 

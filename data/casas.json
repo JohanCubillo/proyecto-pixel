@@ -1090,5 +1090,21 @@
 "lat": 9.918,
 "lon": -84.1,
 "day": 14
+},
+{
+"u": "_itz_swilliefel_",
+"net": "ig",
+"prov": "Pueblo Pixel",
+"canton": "",
+"dist": "",
+"lat": 10.72,
+"lon": -82.78,
+"day": 14,
+"oro": true,
+"dono": 1000,
+"pueblo": {
+"a": 1.15,
+"r": 5.6
+}
 }
 ]
