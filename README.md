@@ -5,6 +5,7 @@ Mapa 3D de Costa Rica: cada persona que comenta tiene su casita en el distrito q
 - Buscá tu casa por tu @ (o abrí `?u=tu_usuario` para ir directo a ella).
 - **Recorrido de La Tucaneta**: el bus va dejando a los nuevos del último día.
 - **Guerra de provincias**: la provincia con más casas lleva la corona.
+- **Lluvia de casas**: al abrir el mapa, las casas del último día caen del cielo una por una. Tecla **C** para repetirla (para grabar el video); `?caer=0` la apaga.
 - `?prueba=30000` llena el mapa con casas de prueba para medir el rendimiento.
 
 ## Agregar casas

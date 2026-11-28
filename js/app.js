@@ -210,10 +210,10 @@ const bodies = new THREE.InstancedMesh(bodyG, new THREE.MeshStandardMaterial({ c
 const roofs = new THREE.InstancedMesh(roofG, new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: .6 }), Math.max(1, N));
 const wins = new THREE.InstancedMesh(winG, new THREE.MeshStandardMaterial({ color: 0xffd47a, emissive: 0xffb02e, emissiveIntensity: 1.2 }), Math.max(1, N));
 bodies.castShadow = roofs.castShadow = true; bodies.count = roofs.count = wins.count = N;
-const M4 = new THREE.Matrix4(), Q = new THREE.Quaternion(), UP = new THREE.Vector3(0, 1, 0), SC = new THREE.Vector3();
+const PV = new THREE.Vector3(), M4 = new THREE.Matrix4(), Q = new THREE.Quaternion(), UP = new THREE.Vector3(0, 1, 0), SC = new THREE.Vector3();
 const roofCol = p => new THREE.Color(p.color ? p.color : p.net === 'tt' ? 0x3c78dc : 0xdc3c46);
 function place(i) {
-  const h = houses[i]; Q.setFromAxisAngle(UP, h.rot); SC.setScalar(Math.max(.0001, h.s * HS)); M4.compose(h.pos, Q, SC);
+  const h = houses[i]; Q.setFromAxisAngle(UP, h.rot); SC.setScalar(Math.max(.0001, h.s * HS)); PV.copy(h.pos); PV.y += h.dy || 0; M4.compose(PV, Q, SC);
   bodies.setMatrixAt(i, M4); roofs.setMatrixAt(i, M4); wins.setMatrixAt(i, M4);
 }
 const dirty = () => { bodies.instanceMatrix.needsUpdate = roofs.instanceMatrix.needsUpdate = wins.instanceMatrix.needsUpdate = true; };
@@ -239,7 +239,7 @@ const golds = [];
     glow.position.y = .7 * HS; glow.scale.setScalar(3.2 * HS); grp.add(glow);
     const stars = [];
     for (let k = 0; k < 6; k++) { const st = new THREE.Sprite(new THREE.SpriteMaterial({ map: starT, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending })); st.userData.o = k / 6; grp.add(st); stars.push(st); }
-    scene.add(grp); golds.push({ glow, stars });
+    scene.add(grp); golds.push({ h, grp, glow, stars });
   }
 }
 
@@ -417,6 +417,34 @@ function stepTour(dt) {
   }
 }
 
+// ---------------------------------------------------------------- lluvia de casas: las nuevas caen del cielo
+let drop = null;
+function startDrop() {
+  stopTour();
+  const last = Math.max(0, ...houses.map(h => h.p.day || 0));
+  const list = houses.map((_, i) => i).filter(i => (houses[i].p.day || 0) === last);
+  if (!list.length) return;
+  list.sort((a, b) => houses[a].pos.x - houses[b].pos.x);           // caen de oeste a este
+  const H = 40 * HS, spread = Math.min(4.5, .9 + list.length * .045);
+  list.forEach((i, k) => { houses[i].dy = H; houses[i].delay = (k / list.length) * spread + Math.random() * .15; place(i); });
+  dirty(); drop = { t: -1.2, list, H, landed: 0, base: N - list.length }; setCasas(drop.base);
+}
+function stepDrop(dt) {
+  if (!drop) return;
+  drop.t += dt; let landed = 0;
+  for (const i of drop.list) {
+    const h = houses[i], u = (drop.t - h.delay) / .75;
+    if (u <= 0) h.dy = drop.H;
+    else if (u < 1) h.dy = drop.H * (1 - u * u);                                   // cae acelerando
+    else if (u < 1.45) { h.dy = .55 * HS * Math.sin((u - 1) / .45 * Math.PI); h.s = 1 + .12 * Math.sin((u - 1) / .45 * Math.PI * 2); landed++; }  // rebote
+    else { h.dy = 0; h.s = 1; landed++; }
+    place(i);
+  }
+  dirty();
+  if (landed !== drop.landed) { drop.landed = landed; setCasas(drop.base + landed); }
+  if (landed === drop.list.length && drop.list.every(i => houses[i].dy === 0)) { drop = null; setCasas(N); }
+}
+
 // ---------------------------------------------------------------- botones
 $('tour').onclick = () => tour ? stopTour() : startTour();
 $('btnTown').onclick = goTown;
@@ -436,7 +464,8 @@ addEventListener('resize', size); size();
 cam.position.copy(OVER).add(new THREE.Vector3(0, 320, 220)); ctr.target.copy(OVER);
 const startU = q.get('u');
 if (startU && byUser.has(startU.replace(/^@/, '').toLowerCase())) focus(houses.indexOf(byUser.get(startU.replace(/^@/, '').toLowerCase())));
-else overview();
+else { overview(); if (q.get('caer') !== '0') startDrop(); }
+addEventListener('keydown', e => { if ((e.key === 'c' || e.key === 'C') && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { overview(); startDrop(); } });
 document.body.classList.add('ready');
 
 // ---------------------------------------------------------------- animación
@@ -444,12 +473,13 @@ const clock = new THREE.Clock(); let frame = 0;
 renderer.setAnimationLoop(() => {
   const dt = Math.min(.1, clock.getDelta()), t = clock.elapsedTime;
   if (fly && !tour) { fly.t = Math.min(1, fly.t + dt / fly.dur); const e = 1 - (1 - fly.t) ** 3; cam.position.lerpVectors(fly.p0, fly.p1, e); ctr.target.lerpVectors(fly.t0, fly.t1, e); if (fly.t >= 1) fly = null; }
-  stepTour(dt);
+  stepTour(dt); stepDrop(dt);
   town.update(t); seaMat.uniforms.t.value = t;
   town.group.position.y = TOWN_Y + Math.sin(t * .5) * .25;
   if (!tour) bus.position.y = town.group.position.y + .02;
   for (const s of smokes) { const u = (t * .12 + s.userData.o) % 1; s.position.set(s.userData.x + u * 2, s.userData.y + u * 5, s.userData.z - u); s.scale.setScalar(.8 + u * 2.4); s.material.opacity = .45 * (1 - u); }
   for (const g of golds) {
+    g.grp.visible = !(g.h.dy > 0) && g.h.s > .5;
     g.glow.material.opacity = .65 + .25 * Math.sin(t * 2.2);
     g.stars.forEach((st, k) => { const u = (t * .35 + st.userData.o) % 1, a = st.userData.o * 6.283 + t * .6; st.position.set(Math.cos(a) * .9 * HS, (.3 + u * 1.6) * HS, Math.sin(a) * .9 * HS); st.scale.setScalar((.18 + .12 * Math.sin(t * 6 + k)) * HS); st.material.opacity = Math.sin(u * Math.PI); });
   }
