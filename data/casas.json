@@ -1896,5 +1896,35 @@
 "lat": 10.017,
 "lon": -84.214,
 "day": 15
+},
+{
+"u": "__1624c_",
+"net": "ig",
+"prov": "Cartago",
+"canton": "",
+"dist": "",
+"lat": 9.864,
+"lon": -83.919,
+"day": 15
+},
+{
+"u": "yahirmorfosis",
+"net": "ig",
+"prov": "Alajuela",
+"canton": "Alajuela",
+"dist": "Alajuela",
+"lat": 10.017,
+"lon": -84.214,
+"day": 15
+},
+{
+"u": "wayy.x_",
+"net": "ig",
+"prov": "Limón",
+"canton": "Pococí",
+"dist": "Guápiles",
+"lat": 10.215,
+"lon": -83.786,
+"day": 15
 }
 ]
