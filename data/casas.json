@@ -1106,5 +1106,795 @@
 "a": 1.2,
 "r": 3.5
 }
+},
+{
+"u": "anthony.lopez.bar",
+"net": "tt",
+"prov": "Cartago",
+"canton": "Alvarado",
+"dist": "Cervantes",
+"lat": 9.889,
+"lon": -83.81,
+"day": 15
+},
+{
+"u": "johnnyjose.morales.ber07",
+"net": "tt",
+"prov": "Alajuela",
+"canton": "Alajuela",
+"dist": "Turrúcares",
+"lat": 9.962,
+"lon": -84.318,
+"day": 15
+},
+{
+"u": "idk_ozczzr_cr",
+"net": "tt",
+"prov": "Alajuela",
+"canton": "San Carlos",
+"dist": "",
+"lat": 10.323,
+"lon": -84.428,
+"day": 15
+},
+{
+"u": "titi_25_08_",
+"net": "tt",
+"prov": "Limón",
+"canton": "Matina",
+"dist": "Estrada",
+"lat": 10.06,
+"lon": -83.36,
+"day": 15
+},
+{
+"u": "seductive.3",
+"net": "tt",
+"prov": "Alajuela",
+"canton": "Alajuela",
+"dist": "San Rafael",
+"lat": 9.99,
+"lon": -84.25,
+"day": 15
+},
+{
+"u": "yeitan_chavarria",
+"net": "tt",
+"prov": "Puntarenas",
+"canton": "Golfito",
+"dist": "Guaycará (Río Claro)",
+"lat": 8.68,
+"lon": -83.06,
+"day": 15
+},
+{
+"u": "lukitasm5",
+"net": "tt",
+"prov": "Alajuela",
+"canton": "Upala",
+"dist": "",
+"lat": 10.898,
+"lon": -85.016,
+"day": 15
+},
+{
+"u": "emi_cana1",
+"net": "tt",
+"prov": "Puntarenas",
+"canton": "Puntarenas",
+"dist": "",
+"lat": 9.976,
+"lon": -84.833,
+"day": 15
+},
+{
+"u": "sebas.ra82",
+"net": "tt",
+"prov": "Guanacaste",
+"canton": "Cañas",
+"dist": "",
+"lat": 10.43,
+"lon": -85.093,
+"day": 15
+},
+{
+"u": "thomas_fpvcrux35",
+"net": "tt",
+"prov": "Limón",
+"canton": "Pococí",
+"dist": "",
+"lat": 10.215,
+"lon": -83.786,
+"day": 15
+},
+{
+"u": "sof8569",
+"net": "tt",
+"prov": "Puntarenas",
+"canton": "Parrita",
+"dist": "",
+"lat": 9.52,
+"lon": -84.322,
+"day": 15
+},
+{
+"u": "jafet_ramirez",
+"net": "tt",
+"prov": "Cartago",
+"canton": "Turrialba",
+"dist": "",
+"lat": 9.904,
+"lon": -83.683,
+"day": 15
+},
+{
+"u": "_joelrodriguez1",
+"net": "tt",
+"prov": "Guanacaste",
+"canton": "La Cruz",
+"dist": "La Cruz (El Jobo)",
+"lat": 11.07,
+"lon": -85.63,
+"day": 15
+},
+{
+"u": "darrellrojas5",
+"net": "tt",
+"prov": "Puntarenas",
+"canton": "Esparza",
+"dist": "",
+"lat": 9.993,
+"lon": -84.664,
+"day": 15
+},
+{
+"u": "michiplayxd",
+"net": "tt",
+"prov": "Puntarenas",
+"canton": "Garabito",
+"dist": "Jacó (Quebrada Amarilla)",
+"lat": 9.615,
+"lon": -84.628,
+"day": 15
+},
+{
+"u": "jean__marie__ph0",
+"net": "tt",
+"prov": "Cartago",
+"canton": "Jiménez",
+"dist": "",
+"lat": 9.899,
+"lon": -83.743,
+"day": 15
+},
+{
+"u": "mathi_2904",
+"net": "tt",
+"prov": "San José",
+"canton": "San José",
+"dist": "San Sebastián",
+"lat": 9.913,
+"lon": -84.083,
+"day": 15
+},
+{
+"u": "bren_luna0",
+"net": "tt",
+"prov": "Cartago",
+"canton": "Turrialba",
+"dist": "",
+"lat": 9.904,
+"lon": -83.683,
+"day": 15
+},
+{
+"u": "cr_josu_2015",
+"net": "tt",
+"prov": "San José",
+"canton": "Vázquez de Coronado",
+"dist": "",
+"lat": 9.977,
+"lon": -83.998,
+"day": 15
+},
+{
+"u": "xluis.diego.chaco",
+"net": "tt",
+"prov": "Alajuela",
+"canton": "Upala",
+"dist": "",
+"lat": 10.898,
+"lon": -85.016,
+"day": 15
+},
+{
+"u": "lor_798",
+"net": "tt",
+"prov": "Limón",
+"canton": "Pococí",
+"dist": "",
+"lat": 10.215,
+"lon": -83.786,
+"day": 15
+},
+{
+"u": "braywz_vp7",
+"net": "tt",
+"prov": "San José",
+"canton": "Puriscal",
+"dist": "",
+"lat": 9.848,
+"lon": -84.31,
+"day": 15
+},
+{
+"u": "cebo_mtb_",
+"net": "tt",
+"prov": "San José",
+"canton": "Mora",
+"dist": "Colón",
+"lat": 9.913,
+"lon": -84.244,
+"day": 15
+},
+{
+"u": "userr_99_m",
+"net": "tt",
+"prov": "San José",
+"canton": "Desamparados",
+"dist": "",
+"lat": 9.898,
+"lon": -84.065,
+"day": 15
+},
+{
+"u": "eythan633",
+"net": "tt",
+"prov": "Puntarenas",
+"canton": "Golfito",
+"dist": "",
+"lat": 8.64,
+"lon": -83.182,
+"day": 15
+},
+{
+"u": "antz_120",
+"net": "tt",
+"prov": "Limón",
+"canton": "Talamanca",
+"dist": "Sixaola",
+"lat": 9.52,
+"lon": -82.62,
+"day": 15
+},
+{
+"u": "ignacioalarcnbarq",
+"net": "tt",
+"prov": "Cartago",
+"canton": "Paraíso",
+"dist": "",
+"lat": 9.838,
+"lon": -83.866,
+"day": 15
+},
+{
+"u": "sm081201",
+"net": "tt",
+"prov": "Limón",
+"canton": "Pococí",
+"dist": "Cariari",
+"lat": 10.37,
+"lon": -83.73,
+"day": 15
+},
+{
+"u": "lacabolla0",
+"net": "tt",
+"prov": "Puntarenas",
+"canton": "Puntarenas",
+"dist": "Paquera",
+"lat": 9.82,
+"lon": -84.94,
+"day": 15
+},
+{
+"u": "yosimar_r1",
+"net": "tt",
+"prov": "Cartago",
+"canton": "Turrialba",
+"dist": "",
+"lat": 9.904,
+"lon": -83.683,
+"day": 15
+},
+{
+"u": "miaumiau0960",
+"net": "tt",
+"prov": "Cartago",
+"canton": "Cartago",
+"dist": "Dulce Nombre",
+"lat": 9.845,
+"lon": -83.893,
+"day": 15
+},
+{
+"u": "santivargas221",
+"net": "tt",
+"prov": "Alajuela",
+"canton": "San Carlos",
+"dist": "La Fortuna",
+"lat": 10.47,
+"lon": -84.645,
+"day": 15
+},
+{
+"u": "st4_107",
+"net": "tt",
+"prov": "Alajuela",
+"canton": "Alajuela",
+"dist": "Desamparados",
+"lat": 10.033,
+"lon": -84.193,
+"day": 15
+},
+{
+"u": "ian_xz070919",
+"net": "tt",
+"prov": "San José",
+"canton": "Goicoechea",
+"dist": "Purral",
+"lat": 9.958,
+"lon": -84.01,
+"day": 15
+},
+{
+"u": "angeludtfqz",
+"net": "tt",
+"prov": "Limón",
+"canton": "Pococí",
+"dist": "Guápiles",
+"lat": 10.215,
+"lon": -83.786,
+"day": 15
+},
+{
+"u": "frxnxth0",
+"net": "tt",
+"prov": "Limón",
+"canton": "Limón",
+"dist": "Limón (Cieneguita)",
+"lat": 9.973,
+"lon": -83.048,
+"day": 15
+},
+{
+"u": "jahircarvajal03",
+"net": "tt",
+"prov": "Limón",
+"canton": "Pococí",
+"dist": "Guápiles",
+"lat": 10.215,
+"lon": -83.786,
+"day": 15
+},
+{
+"u": "jxseee171",
+"net": "tt",
+"prov": "Alajuela",
+"canton": "Grecia",
+"dist": "",
+"lat": 10.073,
+"lon": -84.312,
+"day": 15
+},
+{
+"u": "yeidenchamorro",
+"net": "tt",
+"prov": "Puntarenas",
+"canton": "Quepos",
+"dist": "",
+"lat": 9.43,
+"lon": -84.16,
+"day": 15
+},
+{
+"u": "marcelohernndezca",
+"net": "tt",
+"prov": "Heredia",
+"canton": "Santa Bárbara",
+"dist": "",
+"lat": 10.037,
+"lon": -84.157,
+"day": 15
+},
+{
+"u": "joaca365",
+"net": "tt",
+"prov": "Alajuela",
+"canton": "Grecia",
+"dist": "",
+"lat": 10.073,
+"lon": -84.312,
+"day": 15
+},
+{
+"u": "santiagito511",
+"net": "tt",
+"prov": "Guanacaste",
+"canton": "Liberia",
+"dist": "",
+"lat": 10.632,
+"lon": -85.44,
+"day": 15
+},
+{
+"u": "e4n_ethan1",
+"net": "tt",
+"prov": "Cartago",
+"canton": "Paraíso",
+"dist": "",
+"lat": 9.838,
+"lon": -83.866,
+"day": 15
+},
+{
+"u": "ianmurias14",
+"net": "tt",
+"prov": "Cartago",
+"canton": "Turrialba",
+"dist": "",
+"lat": 9.904,
+"lon": -83.683,
+"day": 15
+},
+{
+"u": "josuxxx180",
+"net": "tt",
+"prov": "San José",
+"canton": "Pérez Zeledón",
+"dist": "",
+"lat": 9.373,
+"lon": -83.703,
+"day": 15
+},
+{
+"u": "eli73041",
+"net": "tt",
+"prov": "Puntarenas",
+"canton": "Corredores",
+"dist": "Canoas (Paso Canoas)",
+"lat": 8.533,
+"lon": -82.84,
+"day": 15
+},
+{
+"u": "douma_fan67",
+"net": "tt",
+"prov": "Cartago",
+"canton": "",
+"dist": "",
+"lat": 9.864,
+"lon": -83.919,
+"day": 15
+},
+{
+"u": "el.kiko533",
+"net": "tt",
+"prov": "Heredia",
+"canton": "",
+"dist": "",
+"lat": 10.0,
+"lon": -84.117,
+"day": 15
+},
+{
+"u": "antogwb",
+"net": "tt",
+"prov": "Cartago",
+"canton": "",
+"dist": "",
+"lat": 9.864,
+"lon": -83.919,
+"day": 15
+},
+{
+"u": "aviacin.liam.cr",
+"net": "tt",
+"prov": "Limón",
+"canton": "",
+"dist": "",
+"lat": 9.991,
+"lon": -83.03,
+"day": 15
+},
+{
+"u": "panival3",
+"net": "tt",
+"prov": "Limón",
+"canton": "",
+"dist": "",
+"lat": 9.991,
+"lon": -83.03,
+"day": 15
+},
+{
+"u": "mathiaszr02",
+"net": "tt",
+"prov": "Guanacaste",
+"canton": "",
+"dist": "",
+"lat": 10.632,
+"lon": -85.44,
+"day": 15
+},
+{
+"u": "fabri_2013_",
+"net": "tt",
+"prov": "Heredia",
+"canton": "",
+"dist": "",
+"lat": 10.0,
+"lon": -84.117,
+"day": 15
+},
+{
+"u": "sauuwu7",
+"net": "tt",
+"prov": "Cartago",
+"canton": "",
+"dist": "",
+"lat": 9.864,
+"lon": -83.919,
+"day": 15
+},
+{
+"u": "adrianmatarritagu7",
+"net": "tt",
+"prov": "Limón",
+"canton": "",
+"dist": "",
+"lat": 9.991,
+"lon": -83.03,
+"day": 15
+},
+{
+"u": "e.p.h.d.m_02",
+"net": "tt",
+"prov": "Limón",
+"canton": "",
+"dist": "",
+"lat": 9.991,
+"lon": -83.03,
+"day": 15
+},
+{
+"u": "dominick.chacon.c",
+"net": "tt",
+"prov": "San José",
+"canton": "",
+"dist": "",
+"lat": 9.933,
+"lon": -84.081,
+"day": 15
+},
+{
+"u": "user3391923584202",
+"net": "tt",
+"prov": "Heredia",
+"canton": "",
+"dist": "",
+"lat": 10.0,
+"lon": -84.117,
+"day": 15
+},
+{
+"u": "nova_integrante_clan",
+"net": "tt",
+"prov": "Alajuela",
+"canton": "",
+"dist": "",
+"lat": 10.017,
+"lon": -84.214,
+"day": 15
+},
+{
+"u": "cm_tokio12",
+"net": "tt",
+"prov": "San José",
+"canton": "",
+"dist": "",
+"lat": 9.933,
+"lon": -84.081,
+"day": 15
+},
+{
+"u": "harleyozi",
+"net": "tt",
+"prov": "Limón",
+"canton": "",
+"dist": "",
+"lat": 9.991,
+"lon": -83.03,
+"day": 15
+},
+{
+"u": "ale_74511",
+"net": "tt",
+"prov": "Heredia",
+"canton": "",
+"dist": "",
+"lat": 10.0,
+"lon": -84.117,
+"day": 15
+},
+{
+"u": "pupi1275",
+"net": "tt",
+"prov": "Limón",
+"canton": "",
+"dist": "",
+"lat": 9.991,
+"lon": -83.03,
+"day": 15
+},
+{
+"u": "matico575",
+"net": "tt",
+"prov": "San José",
+"canton": "",
+"dist": "",
+"lat": 9.933,
+"lon": -84.081,
+"day": 15
+},
+{
+"u": "_sebas_120",
+"net": "tt",
+"prov": "Heredia",
+"canton": "",
+"dist": "",
+"lat": 10.0,
+"lon": -84.117,
+"day": 15
+},
+{
+"u": "jos369348",
+"net": "tt",
+"prov": "Alajuela",
+"canton": "",
+"dist": "",
+"lat": 10.017,
+"lon": -84.214,
+"day": 15
+},
+{
+"u": "gael.navarro20",
+"net": "tt",
+"prov": "San José",
+"canton": "",
+"dist": "",
+"lat": 9.933,
+"lon": -84.081,
+"day": 15
+},
+{
+"u": "elmat7951",
+"net": "tt",
+"prov": "Limón",
+"canton": "",
+"dist": "",
+"lat": 9.991,
+"lon": -83.03,
+"day": 15
+},
+{
+"u": "unhumanomas182",
+"net": "tt",
+"prov": "Limón",
+"canton": "",
+"dist": "",
+"lat": 9.991,
+"lon": -83.03,
+"day": 15
+},
+{
+"u": "eddyjunior63",
+"net": "tt",
+"prov": "Alajuela",
+"canton": "",
+"dist": "",
+"lat": 10.017,
+"lon": -84.214,
+"day": 15
+},
+{
+"u": "josemeza41",
+"net": "tt",
+"prov": "Alajuela",
+"canton": "",
+"dist": "",
+"lat": 10.017,
+"lon": -84.214,
+"day": 15
+},
+{
+"u": "sonialzejv6",
+"net": "tt",
+"prov": "Guanacaste",
+"canton": "",
+"dist": "",
+"lat": 10.632,
+"lon": -85.44,
+"day": 15
+},
+{
+"u": "santijacamo1",
+"net": "tt",
+"prov": "Limón",
+"canton": "",
+"dist": "",
+"lat": 9.991,
+"lon": -83.03,
+"day": 15
+},
+{
+"u": "jorgepro7092",
+"net": "tt",
+"prov": "Cartago",
+"canton": "",
+"dist": "",
+"lat": 9.864,
+"lon": -83.919,
+"day": 15
+},
+{
+"u": "tayler03105",
+"net": "tt",
+"prov": "San José",
+"canton": "",
+"dist": "",
+"lat": 9.933,
+"lon": -84.081,
+"day": 15
+},
+{
+"u": "jader_377",
+"net": "tt",
+"prov": "Heredia",
+"canton": "",
+"dist": "",
+"lat": 10.0,
+"lon": -84.117,
+"day": 15
+},
+{
+"u": "mathe5446",
+"net": "tt",
+"prov": "Alajuela",
+"canton": "",
+"dist": "",
+"lat": 10.017,
+"lon": -84.214,
+"day": 15
+},
+{
+"u": "gabrielaraya320",
+"net": "tt",
+"prov": "San José",
+"canton": "",
+"dist": "",
+"lat": 9.933,
+"lon": -84.081,
+"day": 15
+},
+{
+"u": "andreuc3",
+"net": "tt",
+"prov": "Alajuela",
+"canton": "",
+"dist": "",
+"lat": 10.017,
+"lon": -84.214,
+"day": 15
 }
 ]
